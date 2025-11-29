@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+    <bean id="demoOneBean" class="com.example.springBucks.entity.po.DemoOneBean"/>
+    <bean id="demoTwoBean" name="two" class="com.example.springBucks.entity.po.DemoTwoBean"/>
+    <bean id="demoBean" class="com.example.springBucks.entity.po.DemoBean">
+        <constructor-arg index="0" value="test"/>
+        <constructor-arg index="1" value="18"/>
+    </bean>
+    <bean id="demoBeanOne" class="com.example.springBucks.entity.po.DemoBean">
+        <property name="name" value="test"/>
+        <property name="age" value="18"/>
+    </bean>
+    <bean id="demoThreeBean" class="com.example.springBucks.entity.po.DemoThreeBean"/>
+    <bean id="demoBeanAutoByName" class="com.example.springBucks.entity.po.DemoBeanAuto" autowire="byName"/>
+    <bean id="demoBeanAutoByType" class="com.example.springBucks.entity.po.DemoBeanAuto" autowire="byType"/>
+</beans>
